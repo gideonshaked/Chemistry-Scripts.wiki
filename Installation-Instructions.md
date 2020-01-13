@@ -7,7 +7,7 @@ A list of compatible calculators can be found [here](http://tibasicdev.wikidot.c
 ## 2. Download TI Connect
 TI Connect connects your computer to your graphing calculator, allowing you transfer files and even write TI-BASIC code on an integrated IDE. Once you have determined [which version is best for you](https://education.ti.com/en/software/details/en/B59F6C83468C4574ABFEE93D2BC3F807/swticonnectsoftware#lightbox=TI-Connect-TI-Connect-CE), you can download TI Connect [here](https://education.ti.com/en/products/computer-software/ti-connect-sw) and TI Connect CE [here](https://education.ti.com/en/products/computer-software/ti-connect-ce-sw). Once you have downloaded the program, install and run it.
 ## 3. Select and download your script
-To install a script on your calculator, first you need to download it to your computer. To do so, navigate to the Code page of this repository (top left on menu bar), click on your desired script, and click Download.
+To install a script on your calculator, first you need to download it on to your computer. To do so, navigate to the Code page of this repository (top left on the menu bar), click on your desired script, and click Download.
 ## 4. Transfer program to calculator
 Open TI Connect and plug in your calculator. It should show up under Connected Calculators. Once you have done so click on the Program Editor button on the left (the icon is three blocks stacked in a triangle). Then click on Open Program, navigate to your downloaded file, and open it. Lastly, click the send program button (a calculator with an arrow) and wait for the transfer to complete. To replace a previous version of a downloaded program, select the "replace existing content" option.
 ## 5. Run program
