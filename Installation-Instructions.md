@@ -1,4 +1,4 @@
-Even if you have never seen or touched TI-BASIC code before, installing and making use of any of these scripts is super easy. All you have to do is follow the instructions below
+Even if you have never seen or touched TI-BASIC code before, installing and making use of any of these scripts is super easy. Simply read and follow the instructions below carefully.
 
 ***
 
